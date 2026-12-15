@@ -1,0 +1,14 @@
+# linus cheet sheet
+ls :- this is used to list all the files present in the directory.
+cat :- to print the cintents of a file  on the screen.
+mkdir - to make a directory
+rmdir - to remove a directory
+ls -a :- to list all files including hidden ones
+pwd:- print working directory
+cd change directory
+touch- to create a new file
+cp- cp is used to copy a file or directory.
+mv- this is used to move or rename a file or directory.
+rm- removes a file
+whoami-shoes the current user logged in the pc.
+cd..-moves up one directory level
