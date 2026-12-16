@@ -11,4 +11,8 @@ cp- cp is used to copy a file or directory.
 mv- this is used to move or rename a file or directory.
 rm- removes a file
 whoami-shoes the current user logged in the pc.
-cd..-moves up one directory level
+cd ..-moves up one directory level
+nano-opens a simple text editor in the terminal
+clear-clears the terminal screen
+history-shows all commands you have typed.
+cd ~-moves directly back to your home directory.
