@@ -16,3 +16,8 @@ nano-opens a simple text editor in the terminal
 clear-clears the terminal screen
 history-shows all commands you have typed.
 cd ~-moves directly back to your home directory.
+hostname — Shows the system's hostname.
+ip a (or ifconfig) — Shows network interfaces and IP addresses.
+ping <host> — Tests basic connectivity to another host/IP.
+ss -tuln (or netstat -tuln) — Lists listening TCP/UDP ports and services.
+ps aux — Lists all running processes (useful for spotting suspicious activity).
